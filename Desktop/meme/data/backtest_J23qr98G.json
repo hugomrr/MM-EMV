@@ -1,0 +1,238 @@
+{
+  "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
+  "days_analyzed": 30,
+  "stats": {
+    "total_trades": 22,
+    "win_rate": 0.0,
+    "total_pnl_usd": -40.0,
+    "avg_pnl_pct": -18.181818181818183,
+    "best_trade_pct": 0.0,
+    "worst_trade_pct": -100.0,
+    "avg_hold_hours": 0.07972222222222222,
+    "avg_hold_time_seconds": 287.0,
+    "dead_tokens": 22
+  },
+  "verdict": "\u274c NO COPIAR \u2014 Bajo win rate o PnL negativo",
+  "trades": [
+    {
+      "token_mint": "DdPrHYqM8Ueovnk9kAnAgoGhswkuaTqmxcoZzU3Zpump",
+      "token_symbol": "manlet",
+      "buy_time": 1782931400,
+      "sell_time": null,
+      "pnl_usd": -10.0,
+      "pnl_pct": -100.0,
+      "still_open": true,
+      "dead_token": true
+    },
+    {
+      "token_mint": "BZ8SLQP9zCK93zUdYj7XzUKHgVj71PCBXVYKtVSLpump",
+      "token_symbol": "bopdog",
+      "buy_time": 1782988781,
+      "sell_time": 1782990807,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "BJeRKfoG7nYLTX37XVGr1AuXcwdndZA3XyNYvuWLpump",
+      "token_symbol": "BAG",
+      "buy_time": 1782988948,
+      "sell_time": 1782988951,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "EwQkv4SLcNyWE7T7SvcFYZ7zwRxRrUiXbJW5tPyFpump",
+      "token_symbol": "GOONCAT",
+      "buy_time": 1782988940,
+      "sell_time": 1782988942,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "5Xe3JikZrBJdypNpvVRtxfdouyDF6c5uvzyqm3jZpump",
+      "token_symbol": "Pspspsps",
+      "buy_time": 1782988936,
+      "sell_time": 1782988937,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "Cni7BYVnWBGnrbrdzAxiWra1EQRhADTxoZQ74XR8pump",
+      "token_symbol": "TAMARIN",
+      "buy_time": 1782988929,
+      "sell_time": 1782988930,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "HL8iyMPwp6NNztsmABLHNMUxS264bUadnxUXFT8Jpump",
+      "token_symbol": "Shawn",
+      "buy_time": 1782988912,
+      "sell_time": 1782988913,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "BKZTSXkx49tXjC99qTrk84hjJqw1J94JU6hDX1ugpump",
+      "token_symbol": "CD",
+      "buy_time": 1782988902,
+      "sell_time": 1782988903,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "4EpTWrYnAet8T43p7EN3VfJQnWa9U9nERzhuhqQUpump",
+      "token_symbol": "DATA",
+      "buy_time": 1782988889,
+      "sell_time": 1782988889,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "6ADsrds3rrCogMbVWCQVT45wp5fRjnfiFyCPzaMbpump",
+      "token_symbol": "wuf",
+      "buy_time": 1782988880,
+      "sell_time": 1782988881,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "DCxG8XXWtyjVqN9TtLhPN8rt7kttngcPJtx7n5Kxuj3p",
+      "token_symbol": "TOBY",
+      "buy_time": 1782988864,
+      "sell_time": 1782988867,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "GFuxoJ4XGvKgFSYHLS3NHtiw3BZgx4613GtKLi31pump",
+      "token_symbol": "JIJI",
+      "buy_time": 1782988855,
+      "sell_time": 1782988856,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "z4trXMhGt2sSzkLVS8C9t4yF7D9ugR9ALc7T2UFpump",
+      "token_symbol": "PHYSICAL",
+      "buy_time": 1782988555,
+      "sell_time": 1782988555,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "6gTh1jtU9fUyCuEvngcgFaFM5Wax1bcbRkFZZGCCpump",
+      "token_symbol": "BongoCat",
+      "buy_time": 1782988325,
+      "sell_time": 1782988332,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "91PLYNaGwpXWWVAUoAF7V2igQjmP5Zx1NauyGmqKpump",
+      "token_symbol": "MEATS",
+      "buy_time": 1782976936,
+      "sell_time": null,
+      "pnl_usd": -10.0,
+      "pnl_pct": -100.0,
+      "still_open": true,
+      "dead_token": true
+    },
+    {
+      "token_mint": "G4Y4E31xCmsHjd4Bi4VyvmqopAwpbcQwJu2aPk71DPoG",
+      "token_symbol": "doooog",
+      "buy_time": 1782945834,
+      "sell_time": 1782945868,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "4zyXEqfuWs5idC1X7udTyXx1K5aEDLpHdJrsxkyspump",
+      "token_symbol": "0.2",
+      "buy_time": 1782945740,
+      "sell_time": 1782945769,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "token_symbol": "ANSEM",
+      "buy_time": 1782945708,
+      "sell_time": null,
+      "pnl_usd": -10.0,
+      "pnl_pct": -100.0,
+      "still_open": true,
+      "dead_token": true
+    },
+    {
+      "token_mint": "26sC7Bg6MDDW3zVXWK8xXSgep73K29im4XjfbRqApump",
+      "token_symbol": "$15",
+      "buy_time": 1782945509,
+      "sell_time": 1782945544,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "2GGdCUjVpiYfyNy7r1XsLMQosKng2UYgc6Bd3qgomiso",
+      "token_symbol": "miso",
+      "buy_time": 1782907800,
+      "sell_time": 1782907800,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "2CbF4b7DhYFYxDLomaEie1xz4cS3Y4kza46Bxbu9pump",
+      "token_symbol": "nomcat",
+      "buy_time": 1782902478,
+      "sell_time": 1782904638,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "GAefbsZef5zGjacXf65ioie8gzHEnS9xzSWNZsxFpump",
+      "token_symbol": "Horseradish",
+      "buy_time": 1782902317,
+      "sell_time": null,
+      "pnl_usd": -10.0,
+      "pnl_pct": -100.0,
+      "still_open": true,
+      "dead_token": true
+    }
+  ]
+}

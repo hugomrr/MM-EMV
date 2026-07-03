@@ -1,0 +1,17 @@
+{
+  "wallet": "4q4GKBpVmXGhXYNaR4DetQjf5WjHEHhbJ9Wgybt7F8Yu",
+  "days_analyzed": 30,
+  "stats": {
+    "total_trades": 0,
+    "win_rate": 0.0,
+    "total_pnl_usd": 0.0,
+    "avg_pnl_pct": 0.0,
+    "best_trade_pct": 0.0,
+    "worst_trade_pct": 0.0,
+    "avg_hold_hours": 0.0,
+    "avg_hold_time_seconds": 0.0,
+    "dead_tokens": 0
+  },
+  "verdict": "\u26a0\ufe0f  MUESTRA INSUFICIENTE (menos de 5 trades)",
+  "trades": []
+}

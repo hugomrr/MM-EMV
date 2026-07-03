@@ -1,0 +1,158 @@
+{
+  "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+  "days_analyzed": 30,
+  "stats": {
+    "total_trades": 14,
+    "win_rate": 0.0,
+    "total_pnl_usd": 0.0,
+    "avg_pnl_pct": 0.0,
+    "best_trade_pct": 0.0,
+    "worst_trade_pct": 0.0,
+    "avg_hold_hours": 0.024038461538461536,
+    "avg_hold_time_seconds": 86.53846153846153,
+    "dead_tokens": 14
+  },
+  "verdict": "\u274c NO COPIAR \u2014 Bajo win rate o PnL negativo",
+  "trades": [
+    {
+      "token_mint": "7u87YMmSZNFu5XPBYGyBhatYaCX1vnUxSm6r2SoApump",
+      "token_symbol": "BORI",
+      "buy_time": 1783030192,
+      "sell_time": 1783030302,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "797oBu1cLUEBzjGsTPDYCmnBpLZKiX4E3BSkE2Pspump",
+      "token_symbol": "GOLDEN",
+      "buy_time": 1783029732,
+      "sell_time": 1783029836,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "8mhoiWynWYYNTS7zNgCJy2GpAagKPP6JUtXzoPsYpump",
+      "token_symbol": "Protest",
+      "buy_time": 1783029500,
+      "sell_time": 1783029514,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "4huojprnr42k9zCMoYqLWXvjLmManAS5sPoHHxK4pump",
+      "token_symbol": "RETROMAN",
+      "buy_time": 1783029414,
+      "sell_time": 1783029434,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "GtDy2bVqVei8rag6qamgRjHD5tSVWSXJM3qGjNBHbonk",
+      "token_symbol": "Fartless",
+      "buy_time": 1783029187,
+      "sell_time": 1783029187,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "Z6a49C6dumNraUBnDWjfEN5HeHHE7emMhADRsU7pump",
+      "token_symbol": "LUCKY58",
+      "buy_time": 1783028936,
+      "sell_time": 1783028996,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "9HnBwQpmzU9iUEHjyM9iMpx7UhhBjJXQW694z58cpump",
+      "token_symbol": "0xvidocq",
+      "buy_time": 1783028869,
+      "sell_time": 1783028880,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "G81oryiA3qSAbpMihJdeLoyt7KTyLrDu1DPjzkrQpump",
+      "token_symbol": "djt",
+      "buy_time": 1783028543,
+      "sell_time": 1783028547,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "CtbuSLkkWPhpjzUY26Z7cpZfuYVxKF6gDTZLZmo1pump",
+      "token_symbol": "CTO",
+      "buy_time": 1783028340,
+      "sell_time": 1783028445,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "9cPh9fwjcTaUjKNS4gDnBzK2Ce14gp7XKzKoNVTzNEXs",
+      "token_symbol": "ONE",
+      "buy_time": 1783027722,
+      "sell_time": 1783027828,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "token_symbol": "USD1",
+      "buy_time": 1783027722,
+      "sell_time": 1783027828,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "3q1G636WKBkrhJrxgrwvWHsjP3XyZwcMhZ8thCxcpump",
+      "token_symbol": "POTZ",
+      "buy_time": 1783027434,
+      "sell_time": 1783027618,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "PRtSBbKJzQPoeWFruTtTS82ho3mjWjnZEyPumVDb1ep",
+      "token_symbol": "blep",
+      "buy_time": 1783027157,
+      "sell_time": 1783027301,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    },
+    {
+      "token_mint": "6cAHDKbrMTKfdKSaCbhdPLKBh6wCV3PmEgm7UiLQpump",
+      "token_symbol": "HODL",
+      "buy_time": 1783026922,
+      "sell_time": 1783027079,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "still_open": false,
+      "dead_token": true
+    }
+  ]
+}
